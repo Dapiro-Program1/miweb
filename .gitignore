@@ -1,0 +1,2 @@
+#Aquí se específica los archivos o rutas que se deben ignorar
+.env
